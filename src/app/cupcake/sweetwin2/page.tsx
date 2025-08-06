@@ -2,17 +2,17 @@ import Image from 'next/image';
 
 export default function SweetWin2Page() {
   return (
-    <main className="min-h-screen flex flex-col items-center justify-center bg-gradient-to-br from-purple-400 via-pink-400 to-pink-500 p-8 text-center font-sans">
+    <main className="min-h-screen flex flex-col items-center justify-center bg-gradient-to-br from-pink-300 via-purple-200 to-yellow-200 p-8 text-center font-sans">
       <h1 className="text-5xl font-extrabold mb-4 text-white drop-shadow-lg">
-        🍬 Sweet Win! 🍬
+        🍹 Island Refresher Win! 🍹
       </h1>
       <p className="text-2xl mb-6 text-white font-semibold drop-shadow-md">
-        You won a $10 Gift Card! 🌺
+        You won a <strong>$10 Starbucks card</strong> — treat yourself to a refresher! 🍓🍍
       </p>
-      <p className="mb-8 text-pink-100 text-xl font-bold animate-pulse drop-shadow-md">
+      <p className="mb-8 text-white text-xl font-bold animate-pulse drop-shadow-md">
         🎉 SHOUT “HAWAII!” 🎉
       </p>
-
+      
       <div className="mt-12">
         <Image
           src="/lions-logo.png"

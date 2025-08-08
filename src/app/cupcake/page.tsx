@@ -13,7 +13,7 @@ export default function NoPrizePage() {
       </p>
 
 <a
-  href="https://www.jserra.org/give/athletics"
+  href="https://www.blastathletics.com/teams/130756/sponsors/new?referred_by_member_id=1357357"
   target="_blank"
   rel="noopener noreferrer"
   className="inline-block mt-4 px-4 py-2 bg-yellow-500 text-white rounded-xl shadow-md hover:bg-yellow-600 transition"
